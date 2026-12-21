@@ -124,10 +124,12 @@
   .flow svg.arr{width:28px;height:16px;stroke:var(--line);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
   .flow span{font-size:16px;line-height:1.35;color:var(--muted)}
 
-  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start;margin:32px 0 0;padding:0;list-style:none}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:start;margin:32px 0 0}
   .shots figure{margin:0}
   .shots img{display:block;width:100%;height:auto;border:1.5px solid var(--line);border-radius:10px}
   .shots figcaption{margin-top:10px;font-size:15px;color:var(--muted)}
+  .shots .wide{grid-column:1/-1}
+  .shots .wide img{max-width:640px}
 
   .note{margin-top:28px;max-width:60ch}
   .note strong{font-weight:600}
@@ -180,7 +182,7 @@
     .two{grid-template-columns:1fr}
     .role{grid-template-columns:1fr}
     .tests li{grid-template-columns:48px 1fr}
-    .shots{grid-template-columns:1fr}
+    .shots{grid-template-columns:1fr 1fr}
   }
 </style>
 </head>
@@ -321,9 +323,11 @@
           <p class="meta"><span class="status">Coming soon to Google Play.</span> Android, Kotlin. Looking for early testers.</p>
           <p class="desc">Your script floats right beside the camera lens, on top of the camera app you already use, and scrolls by itself while you record. The video comes from your camera app, so the script is not in it.</p>
           <div class="shots">
-            <figure><img src="img/lensline-camera.png" width="1080" height="940" loading="lazy" alt="LensLine script floating over the camera app, with play, speed and resize controls"><figcaption>The script floats over your camera app</figcaption></figure>
-            <figure><img src="img/lensline-editor.png" width="1080" height="990" loading="lazy" alt="LensLine script editor with a title field and script text"><figcaption>Write and save your scripts</figcaption></figure>
-            <figure><img src="img/lensline-settings.png" width="1080" height="780" loading="lazy" alt="LensLine settings with a live preview, scroll speed and text size sliders"><figcaption>Set speed and text size, with a live preview</figcaption></figure>
+            <figure><img src="img/lensline-camera.jpg" width="1080" height="1723" loading="lazy" alt="LensLine script floating over the camera app in portrait, with play, speed, resize and close controls"><figcaption>The script floats over your camera app</figcaption></figure>
+            <figure><img src="img/lensline-editor.png" width="1080" height="2400" loading="lazy" alt="LensLine script editor with a title, the script text, a word count and reading time, and a Start floating prompter button"><figcaption>Write a script and see how long it takes to read</figcaption></figure>
+            <figure><img src="img/lensline-scripts.png" width="1080" height="2400" loading="lazy" alt="LensLine My scripts drawer with a New script button, Import a text file, a search box and a list of saved scripts with word counts and reading times"><figcaption>Keep many scripts, search them, or import a text file</figcaption></figure>
+            <figure><img src="img/lensline-settings.png" width="1080" height="2400" loading="lazy" alt="LensLine prompter settings with a live preview, scroll speed, text size, box opacity, box height, countdown and other toggles"><figcaption>Set speed, size, opacity and more, with a live preview</figcaption></figure>
+            <figure class="wide"><img src="img/lensline-landscape.jpg" width="1701" height="1080" loading="lazy" alt="LensLine script box floating beside the lens over the camera app in landscape"><figcaption>It turns with your phone in landscape</figcaption></figure>
           </div>
 
           <div class="details">
