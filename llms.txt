@@ -7,6 +7,7 @@
 - [Knowlex](https://github.com/asadullahdot/Production-RAG-Service__Portfolio-01): RAG service that answers only from uploaded documents, with citations. Python, FastAPI, OpenAI API, Qdrant, SQLite, pytest. [Live demo](https://knowlex-nm9g.onrender.com/)
 - Customer support agent in n8n: multi-agent workflow using OpenAI GPT models, Pinecone, a custom MCP server, AWS Lambda and promptfoo tests.
 - AWS change-auditing tool: in progress, as architect and product manager.
+- LensLine: floating teleprompter app for Android (Kotlin). Script floats beside the camera lens over the camera app. Coming soon to Google Play. [APK for testers](https://drive.google.com/file/d/1l-wZ7jbigmFvW1UZReBrGWiyItJSeMus/view?usp=sharing)
 
 ## Experience
 
